@@ -1,34 +1,38 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utd-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Stopwatch</title>
- <style>
-            body {
-      color: white;
-      background-color: #2a76cc;
-      font-family: sans-serif;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      min-height: 100vh;
-      margin: 0;
-    }
-          h1 {
-      font-size: 60px;
-      margin: 0;
-    }
-     </style>
-    </head>
-    <body>
-    <h1>STOPWATCH</h1>
-    <p>00:00:00</p>
-    <div class="gumb">
-        <a href>Play</a>
-    </div>
-    </body>
 
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studify - Stopwatch</title>
+    <link rel="stylesheet" href="stopwatch.css">
+</head>
+<body>
+
+    <header>
+        <h2>Studify</h2>
+        <h1>⏱ Stopwatch</h1>
+        <p>Mjeri vrijeme učenja.</p>
+    </header>
+
+    <div class="container">
+
+        <div id="display">00:00:00</div>
+
+        <div class="buttons">
+            <button onclick="start()">▶</button>
+            <button onclick="pause()">❚❚</button>
+            <button onclick="reset()">↻</button>
+        </div>
+
+        <div class="statistics">
+            <h3>Vrijeme učenja danas</h3>
+            <p id="total">00:00:00</p>
+        </div>
+
+    </div>
+
+    <script src="stopwatch.js"></script>
+
+</body>
 </html>
