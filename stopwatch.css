@@ -22,7 +22,7 @@ header p {
     margin-bottom: 35px;
 }
 
-/* Bijela kartica */
+
 .container {
     background-color: white;
     max-width: 450px;
@@ -32,7 +32,7 @@ header p {
     color: #190B9C;
 }
 
-/* Prikaz vremena */
+
 #display {
     background-color: #E4ECFA;
     font-size: clamp(32px, 10vw, 55px);
@@ -41,7 +41,7 @@ header p {
     border-radius: 20px;
 }
 
-/* Gumbi */
+
 .buttons {
     display: flex;
     justify-content: center;
